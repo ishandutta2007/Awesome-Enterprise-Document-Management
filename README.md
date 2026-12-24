@@ -1,10 +1,17 @@
-# Awesome-Enterprise-Document-Management
+![Awesome Enterprise Document Management Banner](assets/banner.svg)
 
-## Top Enterprise Document Management Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Document-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Document-Management?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 📄 Awesome Enterprise Document Management
 
+## 🚀 Top Enterprise Document Management Ecosystem (ECM, IDP, OCR & Records Management)
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+**Curated List of Enterprise SaaS/Commercial Products & Open-Source GitHub Projects**  
 
 *Focused on Enterprise Content Management (ECM), Intelligent Document Processing (IDP) & OCR, Records Retention & Compliance, Collaborative File Sync & Share (EFSS), Knowledge Bases & Digital Archiving*  
 
@@ -28,19 +35,20 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [💻 Open-Source GitHub Projects](#-open-source-github-projects)
+- [📈 Star History](#-star-history)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **Enterprise Document Management Systems (EDMS)** market is estimated at **~$11.8 billion in 2026** (within the broader **~$44.6B–$59.5B Enterprise Content Management (ECM)** market), growing at double-digit rates driven by cloud migration and AI-powered Intelligent Document Processing (IDP). The sector is **moderately fragmented (medium concentration)**: legacy and cloud giants like Microsoft, SAP, OpenText, and Hyland dominate large regulated enterprises, while agile cloud-native, e-signature, and AI/OCR vendors fragment the mid-market.
 
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,49 +65,55 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Open-Source GitHub Projects
+## 💻 Open-Source GitHub Projects
 
+- **[Stirling-PDF (`Stirling-Tools/Stirling-PDF`)](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub Stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
+  Locally hosted, Docker-ready open-source PDF manipulation suite offering merging, splitting, OCR, redaction, signing, and conversion without sending sensitive enterprise files to third-party clouds.
 
+- **[Tesseract OCR (`tesseract-ocr/tesseract`)](https://github.com/tesseract-ocr/tesseract)** [![GitHub Stars](https://img.shields.io/github/stars/tesseract-ocr/tesseract?style=social&color=white)](https://github.com/tesseract-ocr/tesseract/stargazers)  
+  Industry-standard open-source Optical Character Recognition (OCR) engine supporting 100+ languages and LSTM neural network recognition for enterprise document digitization pipelines.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com)**  
+- **[Docling (`docling-project/docling`)](https://github.com/docling-project/docling)** [![GitHub Stars](https://img.shields.io/github/stars/docling-project/docling?style=social&color=white)](https://github.com/docling-project/docling/stargazers)  
+  Open-source document parsing toolkit by IBM Research that converts PDFs, DOCX, PPTX, and scanned images into structured Markdown/JSON with layout, table, and reading-order understanding for RAG and IDP.
 
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Flagship self-hosted open-source document management system that watches incoming scans/emails, runs Tesseract OCR, auto-classifies correspondents/tags via machine learning, and indexes documents for instant search.
 
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+  Fast, collaborative open-source enterprise knowledge base and wiki featuring Markdown editing, Slack/SSO integration, granular permissions, and instant full-text search.
 
+- **[Marker (`VikParuchuri/marker`)](https://github.com/VikParuchuri/marker)** [![GitHub Stars](https://img.shields.io/github/stars/VikParuchuri/marker?style=social&color=white)](https://github.com/VikParuchuri/marker/stargazers)  
+  High-accuracy open-source PDF-to-Markdown/JSON converter using deep learning models to extract complex tables, equations, forms, and multi-column layouts at high speed.
 
-- **[Alfresco Community Edition (`Alfresco/alfresco-community-repo`)](https://github.com)**  
-
-  Enterprise-grade open-source Enterprise Content Management (ECM) platform supporting CMIS standards, versioned repositories, Activiti BPM workflows, full-text search, and granular ACLs.
-
-
-
-- **[Nextcloud Hub (`nextcloud/server`)](https://github.com)**  
-
+- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
   Comprehensive self-hosted Enterprise File Sync & Share (EFSS) and content collaboration platform featuring Collabora/OnlyOffice real-time editing, automated retention rules, and end-to-end encryption.
 
+- **[OCRmyPDF (`ocrmypdf/OCRmyPDF`)](https://github.com/ocrmypdf/OCRmyPDF)** [![GitHub Stars](https://img.shields.io/github/stars/ocrmypdf/OCRmyPDF?style=social&color=white)](https://github.com/ocrmypdf/OCRmyPDF/stargazers)  
+  Open-source CLI and Python library that adds an invisible, searchable OCR text layer to scanned PDFs while preserving original resolution and generating PDF/A archival formats.
 
+- **[Wiki.js (`requarks/wiki`)](https://github.com/requarks/wiki)** [![GitHub Stars](https://img.shields.io/github/stars/requarks/wiki?style=social&color=white)](https://github.com/requarks/wiki/stargazers)  
+  Modern, extensible open-source enterprise wiki built on Node.js with Git-backed storage, LDAP/SAML authentication, and rich media/diagram support.
 
-- **[Mayan EDMS (`mayan-edms/Mayan-EDMS`)](https://gitlab.com)**  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+  Open-source document signing and PDF form-filling platform for self-hosted e-signature workflows, automated reminders, and audit-ready PDF generation.
 
-  Feature-rich open-source Electronic Document Management System built on Django featuring multi-language OCR, document state workflows, cryptographic signature verification, and role-based permissions.
+- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+  Simple, self-hosted open-source documentation and SOP platform organizing enterprise knowledge into intuitive Shelves, Books, Chapters, and Pages.
 
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+  Open-source DocuSign alternative for self-hosted electronic signatures, template management, and verifiable cryptographic signing certificates.
 
+- **[Teedy (`sismics/docs`)](https://github.com/sismics/docs)** [![GitHub Stars](https://img.shields.io/github/stars/sismics/docs?style=social&color=white)](https://github.com/sismics/docs/stargazers)  
+  Lightweight, sleek open-source document management system written in Java featuring built-in OCR, hierarchical tag trees, workflow steps, and encrypted storage.
 
-- **[OwnCloud Infinite Scale (`owncloud/ocis`)](https://github.com)**  
-
+- **[OwnCloud Infinite Scale (`owncloud/ocis`)](https://github.com/owncloud/ocis)** [![GitHub Stars](https://img.shields.io/github/stars/owncloud/ocis?style=social&color=white)](https://github.com/owncloud/ocis/stargazers)  
   Modern, cloud-native open-source file sync, share, and content collaboration platform written in Go with a microservices architecture, Space-based permissions, and zero-database storage.
 
-
-
-- **[OpenKM Community Edition (`openkm/document-management-system`)](https://github.com)**  
-
+- **[OpenKM Community Edition (`openkm/document-management-system`)](https://github.com/openkm/document-management-system)** [![GitHub Stars](https://img.shields.io/github/stars/openkm/document-management-system?style=social&color=white)](https://github.com/openkm/document-management-system/stargazers)  
   Mature open-source Java Electronic Document Management System offering version control, metadata groups, workflow automation, OCR indexing, and audit trails.
 
-
-
-- **[Teedy (`sismics/docs`)](https://github.com)**  
-
-  Lightweight, sleek open-source document management system written in Java featuring built-in OCR, hierarchical tag trees, workflow steps, and encrypted storage.
+- **[Alfresco Community Edition (`Alfresco/alfresco-community-repo`)](https://github.com/Alfresco/alfresco-community-repo)** [![GitHub Stars](https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white)](https://github.com/Alfresco/alfresco-community-repo/stargazers)  
+  Enterprise-grade open-source Enterprise Content Management (ECM) platform supporting CMIS standards, versioned repositories, Activiti BPM workflows, full-text search, and granular ACLs.
 
 
 
@@ -176,3 +190,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 - **[Gotenberg (`gotenberg/gotenberg`)](https://github.com)**
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Document-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Document-Management&type=date&legend=top-left)
