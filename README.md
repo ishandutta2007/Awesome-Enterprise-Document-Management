@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[SAP Document Management Service](https://sap.com)**  
-
-  Cloud Enterprise Content Management (ECM) service built on SAP BTP providing CMIS-compliant repositories, document lifecycle governance, and seamless attachment integration across SAP S/4HANA and Ariba.
-
-
-
-- **[Box (Intelligent Content Management)](https://box.com)**  
-
-  Enterprise cloud content management and collaboration platform featuring Box AI document summarization, Box Governance retention holds, Box Sign e-signatures, and granular zero-trust permissions.
-
-
-
-- **[OpenText Content Cloud (Documentum & Extended ECM)](https://opentext.com)**  
-
-  Industry-benchmark enterprise information management suite governing high-volume records, regulatory compliance, SAP/Salesforce document integration, and automated retention schedules.
-
-
-
-- **[Laserfiche](https://laserfiche.com)**  
-
-  Enterprise content management and business process automation platform offering intelligent capture, no-code approval workflows, DoD 5015.2 records management, and audit trails.
-
-
-
-- **[M-Files](https://m-files.com)**  
-
-  Metadata-driven document management platform organizing files dynamically by "what they are" rather than rigid folder hierarchies, with AI auto-tagging, version control, and co-authoring.
-
-
-
-- **[DocuWare](https://docuware.com)**  
-
-  Cloud document management and workflow automation software specialized in Intelligent Indexing, invoice/contract routing, tamper-proof digital archiving, and ERP integration.
-
-
-
-- **[Microsoft SharePoint (Microsoft 365)](https://microsoft.com)**  
-
-  Ubiquitous enterprise content collaboration, intranet, and document library platform integrating Microsoft Purview retention labels, Syntex document AI, and real-time Office co-authoring.
-
-
-
-- **[Egnyte](https://egnyte.com)**  
-
-  Unified cloud content governance, file sync, and data security platform offering hybrid cloud/on-prem caching, automated PII/ransomware detection, and compliance lifecycle policies.
-
-
-
-- **[PandaDoc](https://pandadoc.com)**  
-
-  All-in-one document automation, proposal builder, contract negotiation, and legally binding electronic signature platform with CRM and payment integrations.
-
-
-
-- **[Hyland OnBase](https://hyland.com)**  
-
-  Enterprise content services platform combining intelligent document capture, low-code case management, workflow automation, and long-term records archiving for regulated industries.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft SharePoint (Microsoft 365)](https://microsoft.com)** | Ubiquitous enterprise content collaboration, intranet, and document library platform integrating Microsoft Purview retention labels, Syntex document AI, and real-time Office co-authoring. | $6/user/month (Microsoft 365 Business Basic, annual) | 1-month (30-day) free trial of Microsoft 365 Business plans; full SharePoint team sites and 1 TB base tenant storage + 10 GB/user during trial. | ~$245B+ annual revenue (Microsoft) |
+| **[SAP Document Management Service](https://sap.com)** | Cloud Enterprise Content Management (ECM) service built on SAP BTP providing CMIS-compliant repositories, document lifecycle governance, and seamless attachment integration across SAP S/4HANA and Ariba. | Standard tier block pricing on SAP BTP (CPEA/PAYG; e.g., ~$25+/month per capacity block) | Free Tier on SAP BTP (PAYG/CPEA): 1 GB storage and 1,000 API calls/month; no SLA. | ~€34.2B (~$37B) annual revenue (SAP) |
+| **[OpenText Content Cloud (Documentum & Extended ECM)](https://opentext.com)** | Industry-benchmark enterprise information management suite governing high-volume records, regulatory compliance, SAP/Salesforce document integration, and automated retention schedules. | ~$580/user/year (~$48/user/month) for Core Content Express packages | 30-day free trial for OpenText Core Content / Documentum Cloud (90-day trial for Core Capture). | ~$5.8B annual revenue (OpenText) |
+| **[Box (Intelligent Content Management)](https://box.com)** | Enterprise cloud content management and collaboration platform featuring Box AI document summarization, Box Governance retention holds, Box Sign e-signatures, and granular zero-trust permissions. | $5/user/month (Business Starter, min 3 users, annual) | Free Individual Plan (1 user, 10 GB storage, 250 MB file upload limit); 14-day free trial for Business plans. | ~$1.09B annual revenue (Box) |
+| **[Hyland OnBase](https://hyland.com)** | Enterprise content services platform combining intelligent document capture, low-code case management, workflow automation, and long-term records archiving for regulated industries. | ~$2,000/month estimated entry deployment (or ~£66,750/year for up to 50 users on G-Cloud) | No self-serve free tier or free trial; requires guided sales demo/sandbox provisioning. | ~$850M–$1B est. annual revenue (Hyland Software) |
+| **[Egnyte](https://egnyte.com)** | Unified cloud content governance, file sync, and data security platform offering hybrid cloud/on-prem caching, automated PII/ransomware detection, and compliance lifecycle policies. | $10/user/month (Team plan, 1–10 users); $22/user/month (Business, annual) | 15-day free trial (full feature access for up to 10 users); no permanent free tier. | ~$250M+ ARR / $2.9B valuation (2025) |
+| **[M-Files](https://m-files.com)** | Metadata-driven document management platform organizing files dynamically by "what they are" rather than rigid folder hierarchies, with AI auto-tagging, version control, and co-authoring. | ~$65/seat/month (€60–€65/seat/month, Essentials, annual) | 30-day free cloud trial (preloaded environment, provisioned via demo/sales). | ~€120M–€135M+ ($130M+) ARR |
+| **[PandaDoc](https://pandadoc.com)** | All-in-one document automation, proposal builder, contract negotiation, and legally binding electronic signature platform with CRM and payment integrations. | $19/user/month (Starter, annual) | Free eSign Plan: $0 forever, limited to 5 documents/month, 2 recipients/document, and 5 templates. | ~$100M+ ARR / $1B valuation |
+| **[Laserfiche](https://laserfiche.com)** | Enterprise content management and business process automation platform offering intelligent capture, no-code approval workflows, DoD 5015.2 records management, and audit trails. | ~$42–$54/user/month (Starter/Business+ tiers, min user blocks) | 45-day free cloud trial (provisioned via certified partner or demo request); no permanent free tier. | ~$65M–$76M est. annual revenue |
+| **[DocuWare](https://docuware.com)** | Cloud document management and workflow automation software specialized in Intelligent Indexing, invoice/contract routing, tamper-proof digital archiving, and ERP integration. | ~$20–$30+/user/month estimated (based on seat & storage blocks) | 30-day free cloud trial (full functionality, provisioned via demo registration); no permanent free tier. | ~€54.8M+ ($60M+) est. standalone revenue (Ricoh subsidiary) |
 
 
 
