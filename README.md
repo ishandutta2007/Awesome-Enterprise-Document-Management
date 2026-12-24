@@ -194,3 +194,13 @@ The global **Enterprise Document Management Systems (EDMS)** market is estimated
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Document-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Document-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Document Management**! If you found this curated list helpful, please consider:
+
+- ⭐ **Starring** the repository on GitHub
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team, colleagues, or community
+
+If you'd like to support the ongoing maintenance of this list, you can also buy me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**!
